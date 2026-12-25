@@ -1,5 +1,36 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended", ":enablePreCommit"],
-  "rangeStrategy": "update-lockfile"
+  "extends": ["config:recommended", ":enablePreCommit", ":disableRateLimiting"],
+  "schedule": ["* * 1 * *"],
+  "rangeStrategy": "update-lockfile",
+  "groupSingleUpdates": true,
+  "automerge": false,
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "labels": ["security"],
+    "automerge": false,
+    "groupName": "{{manager}} security updates",
+    "groupSlug": "{{manager}}-security-updates",
+    "separateMajorMinor": false
+  },
+  "packageRules": [
+    {
+      "description": "Match pnpm's 24-hour minimum release age",
+      "matchDatasources": ["npm"],
+      "minimumReleaseAge": "24 hours"
+    },
+    {
+      "description": "Group routine updates by package manager",
+      "matchUpdateTypes": ["minor", "patch", "pin", "pinDigest", "digest"],
+      "groupName": "{{manager}} dependencies",
+      "groupSlug": "{{manager}}-dependencies"
+    },
+    {
+      "description": "Require approval for each major upgrade",
+      "matchUpdateTypes": ["major"],
+      "groupName": null,
+      "dependencyDashboardApproval": true,
+      "dependencyDashboardCategory": "Major updates"
+    }
+  ]
 }

@@ -1,6 +1,9 @@
 # build output
 dist/
 .wrangler/
+.cloudflare/
+.dev.vars
+.dev.vars.*
 
 # dependencies
 node_modules/

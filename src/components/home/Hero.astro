@@ -11,11 +11,15 @@ const { name, about, gradient } = Astro.props;
 <section>
   <p>Hey, mein Name ist</p>
   <h1
-    class={gradient
-      ? "my-4 text-7xl md:text-8xl bg-linear-to-r from-violet-500 via-cyan-500 to-pink-500 bg-clip-text text-transparent"
-      : "my-4"}
+    class={
+      gradient
+        ? "my-4 text-7xl md:text-8xl bg-linear-to-r from-violet-500 via-cyan-500 to-pink-500 bg-clip-text text-transparent"
+        : "my-4"
+    }
   >
     {name}
   </h1>
-  {about.map((paragraph) => <p class="mb-2 text-lg">{paragraph}</p>)}
+  {about.map((paragraph) => (
+    <p class="mb-2 text-lg">{paragraph}</p>
+  ))}
 </section>

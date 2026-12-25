@@ -23,15 +23,13 @@ const links = [
     {description && <p class="text-muted-foreground text-xl">{description}</p>}
   </div>
   <div class="flex w-min flex-row items-center space-x-4">
-    {
-      links.map(
-        ([label, href]) =>
-          href && (
-            <Button href={href} target="_blank" variant="primary" size="sm">
-              {label}
-            </Button>
-          ),
-      )
-    }
+    {links.map(
+      ([label, href]) =>
+        href && (
+          <Button href={href} target="_blank" variant="primary" size="sm">
+            {label}
+          </Button>
+        ),
+    )}
   </div>
 </section>

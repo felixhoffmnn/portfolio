@@ -18,15 +18,15 @@ const { item } = Astro.props;
   </div>
   <p class="text-highlight text-sm">{item.location}</p>
   <ul class="list-inside list-disc">
-    {item.description.map((desc) => <li>{desc}</li>)}
+    {item.description.map((desc) => (
+      <li>{desc}</li>
+    ))}
   </ul>
-  {
-    item.skills && (
-      <div class="mt-3 flex flex-wrap gap-2">
-        {item.skills.map((skill) => (
-          <Badge variant="secondary">{skill}</Badge>
-        ))}
-      </div>
-    )
-  }
+  {item.skills && (
+    <div class="mt-3 flex flex-wrap gap-2">
+      {item.skills.map((skill) => (
+        <Badge variant="secondary">{skill}</Badge>
+      ))}
+    </div>
+  )}
 </div>
