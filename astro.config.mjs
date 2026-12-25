@@ -7,6 +7,7 @@ import { defineConfig } from "astro/config";
 export default defineConfig({
   site: "https://felix-hoffmann.dev",
   output: "static",
+  session: false,
   adapter: cloudflare({ imageService: "compile", prerenderEnvironment: "node" }),
   prefetch: {
     prefetchAll: true,

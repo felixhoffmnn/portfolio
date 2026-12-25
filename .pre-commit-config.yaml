@@ -7,6 +7,11 @@ repos:
       - id: mixed-line-ending
         args: [--fix=lf]
       - id: check-yaml
+        exclude: ^pnpm-lock\.yaml$
+      - id: check-yaml
+        name: check pnpm lockfile yaml
+        files: ^pnpm-lock\.yaml$
+        args: [--allow-multiple-documents]
       - id: check-json
       - id: check-toml
       - id: check-merge-conflict
@@ -14,7 +19,7 @@ repos:
         args: [--maxkb=1024]
       - id: detect-private-key
   - repo: https://github.com/executablebooks/mdformat
-    rev: 0.7.22
+    rev: 1.0.0
     hooks:
       - id: mdformat
         args:
@@ -22,7 +27,6 @@ repos:
           - --number
         additional_dependencies:
           - mdformat-gfm # GitHub Flavored Markdown
-          - mdformat-tables # Better table formatting
           - mdformat-front-matters # Support for YAML front matter
           - mdformat-footnote # Better footnote formatting
           - mdformat-simple-breaks # Better handling thematic breaks

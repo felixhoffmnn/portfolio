@@ -4,7 +4,7 @@
   "private": true,
   "version": "0.0.0",
   "author": "Felix Hoffmann <post@felix-hoffmann.dev>",
-  "packageManager": "pnpm@11.18.0",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
     "node": ">=26 <27"
   },
@@ -17,28 +17,29 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "biome check",
-    "lint:fix": "biome check --write"
+    "lint:fix": "biome check --write",
+    "deploy": "cf deploy"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.1.7",
-    "@astrojs/sitemap": "^3.7.3",
-    "@fontsource-variable/inter": "^5.3.0",
-    "@fontsource-variable/outfit": "^5.3.0",
-    "@tailwindcss/vite": "^4.3.3",
+    "@astrojs/cloudflare": "^15.0.0",
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/outfit": "^5.3.1",
+    "@tailwindcss/vite": "^4.3.5",
     "@unpic/placeholder": "^0.1.2",
-    "astro": "^7.1.6",
+    "astro": "^7.5.3",
     "blurhash": "^2.0.5",
-    "sharp": "^0.35.3",
-    "tailwindcss": "^4.3.3"
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@biomejs/biome": "2.5.6",
+    "@astrojs/check": "^0.9.12",
+    "@biomejs/biome": "2.6.12",
     "@tailwindcss/typography": "^0.5.20",
-    "prettier": "^3.9.6",
-    "prettier-plugin-astro": "^0.14.1",
+    "cf": "^1.4.0",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "typescript": "^6.0.3",
-    "wrangler": "^4.116.0"
+    "typescript": "^6.0.3"
   }
 }

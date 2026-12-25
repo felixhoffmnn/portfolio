@@ -3,16 +3,14 @@
     "collect": {
       "numberOfRuns": 1,
       "maxAutodiscoverUrls": 0,
-      "staticDistDir": "./dist/client"
+      "staticDistDir": "./.cloudflare/output/v1/workers/default/assets"
     },
     "assert": {
       "preset": "lighthouse:recommended",
       "assertions": {
         "heading-order": "warn",
-        "render-blocking-resources": "off",
         "bf-cache": "off",
         "unsized-images": "warn",
-        "uses-responsive-images": "off",
         "unused-css-rules": "off",
         "unused-javascript": "off",
         "color-contrast": "error",
